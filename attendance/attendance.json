@@ -4,12 +4,13 @@
     "studentId": "STU-014",
     "date": "2026-11-29",
     "checkIn": "2026-11-29T13:29:31.827Z",
-    "checkOut": null,
+    "checkOut": "2026-11-29T15:12:29.775Z",
     "breaks": [],
     "breakMinutes": 0,
-    "durationMinutes": null,
-    "status": "running",
-    "onBreak": false
+    "durationMinutes": 102,
+    "status": "completed",
+    "onBreak": false,
+    "autoClosed": false
   },
   {
     "id": "ATT-0206",
