@@ -1,5 +1,17 @@
 [
   {
+    "id": "ATT-0209",
+    "studentId": "STU-021",
+    "date": "2026-11-30",
+    "checkIn": "2026-11-30T04:59:25.366Z",
+    "checkOut": null,
+    "breaks": [],
+    "breakMinutes": 0,
+    "durationMinutes": null,
+    "status": "running",
+    "onBreak": false
+  },
+  {
     "id": "ATT-0208",
     "studentId": "STU-014",
     "date": "2026-11-30",
@@ -9,7 +21,8 @@
     "breakMinutes": 0,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": false
+    "onBreak": false,
+    "autoClosed": false
   },
   {
     "id": "ATT-0207",
