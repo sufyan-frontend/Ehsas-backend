@@ -9,7 +9,8 @@
     "breakMinutes": 0,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": false
+    "onBreak": false,
+    "autoClosed": false
   },
   {
     "id": "ATT-0231",
@@ -46,13 +47,13 @@
     "breaks": [
       {
         "start": "2026-12-05T06:36:59.462Z",
-        "end": null
+        "end": "2026-12-05T09:49:45.160Z"
       }
     ],
-    "breakMinutes": 18,
+    "breakMinutes": 192,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": true,
+    "onBreak": false,
     "autoClosed": false
   },
   {
