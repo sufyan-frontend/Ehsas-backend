@@ -9,7 +9,8 @@
     "breakMinutes": 0,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": false
+    "onBreak": false,
+    "autoClosed": false
   },
   {
     "id": "ATT-0230",
@@ -30,11 +31,16 @@
     "date": "2026-12-05",
     "checkIn": "2026-12-05T05:21:42.706Z",
     "checkOut": null,
-    "breaks": [],
+    "breaks": [
+      {
+        "start": "2026-12-05T06:36:59.462Z",
+        "end": null
+      }
+    ],
     "breakMinutes": 0,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": false,
+    "onBreak": true,
     "autoClosed": false
   },
   {
