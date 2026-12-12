@@ -25,13 +25,13 @@
       },
       {
         "start": "2026-12-12T13:42:17.457Z",
-        "end": null
+        "end": "2026-12-12T13:42:24.645Z"
       }
     ],
     "breakMinutes": 342,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": true,
+    "onBreak": false,
     "autoClosed": false
   },
   {
