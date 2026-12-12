@@ -22,12 +22,16 @@
       {
         "start": "2026-12-12T07:48:37.925Z",
         "end": "2026-12-12T13:31:28.938Z"
+      },
+      {
+        "start": "2026-12-12T13:42:17.457Z",
+        "end": null
       }
     ],
     "breakMinutes": 342,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": false,
+    "onBreak": true,
     "autoClosed": false
   },
   {
