@@ -9,18 +9,19 @@
     "breakMinutes": 0,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": false
+    "onBreak": false,
+    "autoClosed": false
   },
   {
     "id": "ATT-0271",
     "studentId": "STU-020",
     "date": "2026-12-18",
     "checkIn": "2026-12-18T06:44:23.262Z",
-    "checkOut": null,
+    "checkOut": "2026-12-18T10:59:13.875Z",
     "breaks": [],
     "breakMinutes": 0,
-    "durationMinutes": null,
-    "status": "running",
+    "durationMinutes": 254,
+    "status": "completed",
     "onBreak": false,
     "autoClosed": false
   },
