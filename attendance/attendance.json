@@ -17,11 +17,11 @@
     "studentId": "STU-013",
     "date": "2026-12-21",
     "checkIn": "2026-12-21T05:56:43.406Z",
-    "checkOut": null,
+    "checkOut": "2026-12-21T10:43:11.897Z",
     "breaks": [],
     "breakMinutes": 0,
-    "durationMinutes": null,
-    "status": "running",
+    "durationMinutes": 286,
+    "status": "completed",
     "onBreak": false,
     "autoClosed": false
   },
@@ -37,7 +37,7 @@
         "end": null
       }
     ],
-    "breakMinutes": 0,
+    "breakMinutes": 217,
     "durationMinutes": null,
     "status": "running",
     "onBreak": true,
