@@ -1,15 +1,28 @@
 [
   {
-    "id": "ATT-0278",
-    "studentId": "STU-009",
-    "date": "2026-12-21",
-    "checkIn": "2026-12-21T16:01:26.532Z",
+    "id": "ATT-0279",
+    "studentId": "STU-013",
+    "date": "2026-12-22",
+    "checkIn": "2026-12-22T05:41:58.320Z",
     "checkOut": null,
     "breaks": [],
     "breakMinutes": 0,
     "durationMinutes": null,
     "status": "running",
     "onBreak": false
+  },
+  {
+    "id": "ATT-0278",
+    "studentId": "STU-009",
+    "date": "2026-12-21",
+    "checkIn": "2026-12-21T16:01:26.532Z",
+    "checkOut": "2026-12-21T23:59:59.999Z",
+    "breaks": [],
+    "breakMinutes": 0,
+    "durationMinutes": 478,
+    "status": "completed",
+    "onBreak": false,
+    "autoClosed": true
   },
   {
     "id": "ATT-0277",
