@@ -34,13 +34,13 @@
     "breaks": [
       {
         "start": "2026-12-23T07:41:31.717Z",
-        "end": null
+        "end": "2026-12-23T09:16:02.538Z"
       }
     ],
-    "breakMinutes": 0,
+    "breakMinutes": 94,
     "durationMinutes": null,
     "status": "running",
-    "onBreak": true,
+    "onBreak": false,
     "autoClosed": false
   },
   {
